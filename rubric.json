@@ -1,0 +1,19 @@
+{
+  "correctness": {
+    "weight": 60,
+    "signal": "fraction of core pytest cases passing (test_* excluding test_edge_*)"
+  },
+  "edge_cases": {
+    "weight": 25,
+    "signal": "fraction of edge pytest cases passing (test_edge_* prefix)"
+  },
+  "clarity": {
+    "weight": 15,
+    "signal": "static proxies only: docstring present (7.5) + type hints present (7.5)"
+  },
+  "verdicts": {
+    "ACCEPT": "all core and edge tests pass",
+    "REVISE": "core passes, at least one edge case fails",
+    "REJECT": "any core behavior test fails"
+  }
+}
